@@ -1,0 +1,7 @@
+{
+  "name": "KaMar AI Studio",
+  "description": "Aplikasi interaktif KaMar AI Studio untuk integrasi Google Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
